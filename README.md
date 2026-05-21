@@ -1,17 +1,71 @@
-# flutter_todo_ui
+# ✅ ToDo List UI - Flutter
 
-A new Flutter project.
+This Flutter project is a modern ToDo List homepage UI created using Flutter widgets.
 
-## Getting Started
+The assignment focuses on UI design only and does not include task management functionality.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+# 🎯 Objective
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Build a creative ToDo List UI using Flutter and explore Flutter widget catalog.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+# ✨ Features
+
+- Task Cards
+- Add Task Button
+- Clean Modern Design
+- Custom Containers
+- Responsive UI
+- Priority Indicators
+
+---
+
+# 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+
+---
+
+# 📂 Project Structure
+
+```bash
+lib/
+│
+├── todo_ui.dart
+└── main.dart
+```
+
+---
+
+# 🚀 Run Project
+
+```bash
+flutter pub get
+flutter run
+```
+
+---
+
+# 📸 Screenshot
+
+
+<img width="1679" height="877" alt="image" src="https://github.com/user-attachments/assets/f7cfbf89-6c43-4b86-b14f-7cea6bd224c9" />
+
+
+---
+
+# 👨‍💻 Student Information
+
+Name: Anum Arif
+ID: 2380227
+
+---
+
+# 📄 Assignment
+
+Flutter Lab Assignment — ToDo List UI Design
